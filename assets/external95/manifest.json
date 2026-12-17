@@ -1,0 +1,10 @@
+{
+  "https://huggingface.co/datasets/alrosait/pii-synthetic-ru/resolve/f4ca8b47473e6130fb9ff5b84e41a2844644c9fd/README.md": "41d281be8f408b3ab845f807d9c25836df8106da4b7216273439c6d7955039ee",
+  "https://huggingface.co/datasets/alrosait/pii-synthetic-ru/resolve/f4ca8b47473e6130fb9ff5b84e41a2844644c9fd/synthetic_pii.jsonl": "205a6fad30babb1e4a0f58f40cd93139f6ed6929dc7d483a6d51e1b3c3323016",
+  "https://huggingface.co/datasets/Sanorian/ru-pii-synthetic/resolve/4a12c9325692ebb16c7b6556552f344194caf59a/README.md": "fc1855269ea4476dde160a0d3f47b7bd6babf1ef80e3a8671ecd813375a266d8",
+  "https://huggingface.co/datasets/Sanorian/ru-pii-synthetic/resolve/4a12c9325692ebb16c7b6556552f344194caf59a/synth_domain.json": "13059a3c04fd2a5e2a77872b49da7614864a111e865afe290c7674e3ccee57de",
+  "https://huggingface.co/datasets/Sanorian/ru-pii-synthetic/resolve/4a12c9325692ebb16c7b6556552f344194caf59a/synth_weak_v2.json": "6eaa4a0d36ae9b1a2fed855e66a86ef3b92a7d1fdd319c50af9540cef22e9d8a",
+  "https://huggingface.co/datasets/hivetrace/pii-bench/resolve/cd6a18ace16daf23e79247ccf1e2b245d4054654/README.md": "e8f203645e78f712be38a58b795a23f41c18655b76ec67796478135f6bb60e34",
+  "https://huggingface.co/datasets/hivetrace/pii-bench/resolve/cd6a18ace16daf23e79247ccf1e2b245d4054654/data/domain-00000-of-00001.parquet": "7ef3574273c0fe3a987981e38e32cd2764031a82766ca5b235bfccd1f27058eb",
+  "https://huggingface.co/datasets/hivetrace/pii-bench/resolve/cd6a18ace16daf23e79247ccf1e2b245d4054654/data/entity-00000-of-00001.parquet": "6e0c77d566c2f04e7213917b26f1038336e28fc006551fac7a7f44f7627d5f96"
+}

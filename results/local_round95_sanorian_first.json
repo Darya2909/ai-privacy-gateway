@@ -1,0 +1,157 @@
+{
+  "freeze": "5d4dc0d5bc592acedc13d6763ebcc10c5afbbc4a261fc2fa1702f0affe82d483",
+  "report": {
+    "domain": {
+      "passed": false,
+      "stats": {
+        "format/digits-compact": {
+          "full": 70,
+          "n": 70
+        },
+        "format/digits-separated": {
+          "full": 451,
+          "n": 451
+        },
+        "format/lower": {
+          "full": 69,
+          "n": 69
+        },
+        "format/mixed": {
+          "full": 38,
+          "n": 38
+        },
+        "format/title": {
+          "full": 40,
+          "n": 40
+        },
+        "format/upper": {
+          "full": 83,
+          "n": 83
+        },
+        "total": {
+          "clean_changed": 0,
+          "clean_texts": 0,
+          "correct": 12077,
+          "extra": 1293,
+          "extra_alnum": 1293,
+          "extra_texts": 71,
+          "full": 751,
+          "full_texts": 323,
+          "gold": 12077,
+          "masked": 13370,
+          "n": 751,
+          "positive_texts": 323,
+          "texts": 323,
+          "unmarked": 26248
+        },
+        "type/email": {
+          "full": 75,
+          "n": 75
+        },
+        "type/group code": {
+          "full": 192,
+          "n": 192
+        },
+        "type/organization": {
+          "full": 121,
+          "n": 121
+        },
+        "type/person": {
+          "full": 40,
+          "n": 40
+        },
+        "type/phone": {
+          "full": 218,
+          "n": 218
+        },
+        "type/url": {
+          "full": 105,
+          "n": 105
+        }
+      }
+    },
+    "weak_v2": {
+      "passed": true,
+      "stats": {
+        "format/digits-compact": {
+          "full": 277,
+          "miss": 3,
+          "n": 280
+        },
+        "format/digits-separated": {
+          "full": 1892,
+          "miss": 18,
+          "n": 1930,
+          "partial": 20
+        },
+        "format/lower": {
+          "full": 318,
+          "n": 318
+        },
+        "format/title": {
+          "full": 169,
+          "n": 169
+        },
+        "format/upper": {
+          "full": 68,
+          "miss": 3,
+          "n": 71
+        },
+        "total": {
+          "clean_changed": 0,
+          "clean_texts": 0,
+          "correct": 43070,
+          "extra": 0,
+          "extra_alnum": 0,
+          "extra_texts": 0,
+          "full": 2724,
+          "full_texts": 1859,
+          "gold": 43386,
+          "masked": 43070,
+          "miss": 24,
+          "n": 2768,
+          "partial": 20,
+          "positive_texts": 1900,
+          "texts": 1900,
+          "unmarked": 77800
+        },
+        "type/doc number": {
+          "full": 951,
+          "miss": 3,
+          "n": 971,
+          "partial": 17
+        },
+        "type/email": {
+          "full": 44,
+          "n": 44
+        },
+        "type/inn": {
+          "full": 155,
+          "n": 155
+        },
+        "type/passport": {
+          "full": 910,
+          "miss": 21,
+          "n": 934,
+          "partial": 3
+        },
+        "type/person": {
+          "full": 169,
+          "n": 169
+        },
+        "type/phone": {
+          "full": 78,
+          "n": 78
+        },
+        "type/snils": {
+          "full": 67,
+          "n": 67
+        },
+        "type/url": {
+          "full": 350,
+          "n": 350
+        }
+      }
+    }
+  }
+}

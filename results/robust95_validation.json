@@ -1,0 +1,38 @@
+{
+  "l": {
+    "validation": {
+      "texts": 80,
+      "positive": 70,
+      "duplicates": 0,
+      "repeated_templates": 0,
+      "multiple": 70,
+      "full_names": 94,
+      "repeated_names": 1
+    },
+    "sha256": "f81d197ca9c0bf2e52a11490368324b1845e32b1eb0a9021460c7e1bcd805a80"
+  },
+  "m": {
+    "validation": {
+      "texts": 80,
+      "positive": 70,
+      "duplicates": 0,
+      "repeated_templates": 0,
+      "multiple": 63,
+      "full_names": 85,
+      "repeated_names": 16
+    },
+    "sha256": "cdd979b2176689930e3abc61d3631f9a0689f6eebae1f2af1373d9a6f63cd1be"
+  },
+  "n": {
+    "validation": {
+      "texts": 80,
+      "positive": 70,
+      "duplicates": 0,
+      "repeated_templates": 0,
+      "multiple": 70,
+      "full_names": 87,
+      "repeated_names": 0
+    },
+    "sha256": "3ae991d55c46288f5417be7da1b0fe1cd708e97c68c998dabe9c70c20abc832b"
+  }
+}

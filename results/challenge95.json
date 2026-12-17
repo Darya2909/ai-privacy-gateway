@@ -1,0 +1,77 @@
+{
+  "total": {
+    "texts": 36,
+    "correct": 389,
+    "masked": 396,
+    "gold": 517,
+    "extra_texts": 2,
+    "extra_alnum": 7,
+    "n": 32,
+    "full": 23,
+    "partial": 5,
+    "miss": 4
+  },
+  "type/CASE": {
+    "n": 4,
+    "full": 4
+  },
+  "format/title": {
+    "n": 12,
+    "full": 11,
+    "partial": 1
+  },
+  "type/TYPO": {
+    "n": 3,
+    "full": 3
+  },
+  "format/lower": {
+    "n": 7,
+    "full": 2,
+    "miss": 4,
+    "partial": 1
+  },
+  "type/INITIAL": {
+    "n": 3,
+    "full": 2,
+    "partial": 1
+  },
+  "type/ADDRESS": {
+    "n": 3,
+    "partial": 3
+  },
+  "format/digits-separated": {
+    "n": 7,
+    "partial": 3,
+    "full": 4
+  },
+  "type/CONTACT": {
+    "n": 3,
+    "full": 3
+  },
+  "format/digits-compact": {
+    "n": 6,
+    "full": 6
+  },
+  "type/DOC": {
+    "n": 4,
+    "full": 4
+  },
+  "type/BANK": {
+    "n": 3,
+    "full": 3
+  },
+  "type/THIRD": {
+    "n": 3,
+    "full": 3
+  },
+  "type/HEALTH": {
+    "n": 3,
+    "miss": 2,
+    "partial": 1
+  },
+  "type/INDIRECT": {
+    "n": 3,
+    "miss": 2,
+    "full": 1
+  }
+}

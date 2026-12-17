@@ -1,0 +1,126 @@
+{
+  "type/PERSON": {
+    "n": 2,
+    "full": 2
+  },
+  "format/title": {
+    "n": 2,
+    "full": 2
+  },
+  "messages": {
+    "texts": 3036,
+    "positive_texts": 1459,
+    "full_texts": 1459,
+    "Адрес": 583,
+    "Адрес_full": 583,
+    "ЭлектроннаяПочта": 672,
+    "ЭлектроннаяПочта_full": 672,
+    "Телефон": 196,
+    "Телефон_full": 196,
+    "Description": 9,
+    "Description_full": 9
+  },
+  "questions": {
+    "texts": 6,
+    "positive_texts": 2,
+    "full_texts": 2,
+    "clean_texts": 4,
+    "clean_changed": 0,
+    "unmarked": 426,
+    "extra": 0,
+    "correct": 26,
+    "masked": 26,
+    "gold": 26,
+    "extra_texts": 0,
+    "extra_alnum": 0,
+    "n": 2,
+    "full": 2
+  },
+  "cpu_ms": {
+    "p50": 107.731,
+    "p95": 163.009
+  },
+  "names": {
+    "n": 512,
+    "positive_texts": 512,
+    "full_texts": 512,
+    "masked": 8030,
+    "correct": 8030,
+    "full": 512,
+    "excess": 0
+  },
+  "independent": {
+    "total": {
+      "texts": 50,
+      "positive_texts": 45,
+      "full_texts": 45,
+      "clean_texts": 5,
+      "clean_changed": 0,
+      "unmarked": 930,
+      "extra": 15,
+      "correct": 731,
+      "masked": 746,
+      "gold": 731,
+      "extra_texts": 3,
+      "extra_alnum": 14,
+      "n": 46,
+      "full": 46
+    },
+    "type/CASE": {
+      "n": 6,
+      "full": 6
+    },
+    "format/title": {
+      "n": 18,
+      "full": 18
+    },
+    "type/TYPO": {
+      "n": 4,
+      "full": 4
+    },
+    "type/INITIAL": {
+      "n": 4,
+      "full": 4
+    },
+    "type/ADDRESS": {
+      "n": 4,
+      "full": 4
+    },
+    "format/digits-separated": {
+      "n": 12,
+      "full": 12
+    },
+    "type/CONTACT": {
+      "n": 4,
+      "full": 4
+    },
+    "format/lower": {
+      "n": 10,
+      "full": 10
+    },
+    "format/digits-compact": {
+      "n": 6,
+      "full": 6
+    },
+    "type/DOC": {
+      "n": 7,
+      "full": 7
+    },
+    "type/BANK": {
+      "n": 5,
+      "full": 5
+    },
+    "type/THIRD": {
+      "n": 4,
+      "full": 4
+    },
+    "type/HEALTH": {
+      "n": 4,
+      "full": 4
+    },
+    "type/INDIRECT": {
+      "n": 4,
+      "full": 4
+    }
+  }
+}

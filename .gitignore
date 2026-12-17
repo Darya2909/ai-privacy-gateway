@@ -1,0 +1,10 @@
+.trial-libs/
+.spacy-libs/
+assets/
+__pycache__/
+*.part
+*.log
+results/
+uchebnye-dannye/
+fixtures/
+*95.txt

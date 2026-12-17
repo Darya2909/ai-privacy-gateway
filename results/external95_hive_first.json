@@ -1,0 +1,207 @@
+{
+  "freeze": "5c17b1d983425237ec34ad3e4efd5320d6ac889e1ffea123f704cea5dec67522",
+  "report": {
+    "hive_domain": {
+      "passed": false,
+      "stats": {
+        "format/digits-compact": {
+          "full": 234,
+          "miss": 61,
+          "n": 295
+        },
+        "format/digits-separated": {
+          "full": 189,
+          "n": 209,
+          "partial": 20
+        },
+        "format/lower": {
+          "full": 99,
+          "miss": 1,
+          "n": 100
+        },
+        "format/title": {
+          "full": 153,
+          "n": 153
+        },
+        "total": {
+          "clean_changed": 6,
+          "clean_texts": 378,
+          "correct": 10689,
+          "extra": 504,
+          "extra_alnum": 493,
+          "extra_texts": 43,
+          "full": 675,
+          "full_texts": 440,
+          "gold": 11790,
+          "masked": 11193,
+          "miss": 62,
+          "n": 757,
+          "partial": 20,
+          "positive_texts": 522,
+          "texts": 900,
+          "unmarked": 68058
+        },
+        "type/ADDRESS": {
+          "full": 86,
+          "n": 106,
+          "partial": 20
+        },
+        "type/BANK_CARD_NUMBER": {
+          "full": 22,
+          "n": 22
+        },
+        "type/CVC": {
+          "full": 2,
+          "miss": 5,
+          "n": 7
+        },
+        "type/EMAIL": {
+          "full": 103,
+          "n": 103
+        },
+        "type/INN": {
+          "full": 48,
+          "n": 48
+        },
+        "type/KPP": {
+          "full": 7,
+          "miss": 17,
+          "n": 24
+        },
+        "type/NAME": {
+          "full": 157,
+          "miss": 1,
+          "n": 158
+        },
+        "type/OGRN": {
+          "full": 6,
+          "miss": 17,
+          "n": 23
+        },
+        "type/OGRNIP": {
+          "full": 16,
+          "miss": 1,
+          "n": 17
+        },
+        "type/PASSPORT_NUMBER": {
+          "full": 50,
+          "n": 50
+        },
+        "type/PHONE_NUMBER": {
+          "full": 147,
+          "n": 147
+        },
+        "type/SNILS": {
+          "full": 27,
+          "n": 27
+        },
+        "type/TOKEN": {
+          "full": 4,
+          "miss": 21,
+          "n": 25
+        }
+      }
+    },
+    "hive_entity": {
+      "passed": false,
+      "stats": {
+        "format/digits-compact": {
+          "full": 399,
+          "miss": 241,
+          "n": 640
+        },
+        "format/digits-separated": {
+          "full": 98,
+          "n": 139,
+          "partial": 41
+        },
+        "format/lower": {
+          "full": 61,
+          "n": 61
+        },
+        "format/title": {
+          "full": 70,
+          "n": 70
+        },
+        "total": {
+          "clean_changed": 0,
+          "clean_texts": 0,
+          "correct": 12036,
+          "extra": 185,
+          "extra_alnum": 184,
+          "extra_texts": 18,
+          "full": 628,
+          "full_texts": 628,
+          "gold": 17668,
+          "masked": 12221,
+          "miss": 241,
+          "n": 910,
+          "partial": 41,
+          "positive_texts": 910,
+          "texts": 910,
+          "unmarked": 41345
+        },
+        "type/ADDRESS": {
+          "full": 40,
+          "n": 70,
+          "partial": 30
+        },
+        "type/BANK_CARD_NUMBER": {
+          "full": 68,
+          "miss": 2,
+          "n": 70
+        },
+        "type/CVC": {
+          "full": 17,
+          "miss": 53,
+          "n": 70
+        },
+        "type/EMAIL": {
+          "full": 70,
+          "n": 70
+        },
+        "type/INN": {
+          "full": 70,
+          "n": 70
+        },
+        "type/KPP": {
+          "full": 5,
+          "miss": 65,
+          "n": 70
+        },
+        "type/NAME": {
+          "full": 70,
+          "n": 70
+        },
+        "type/OGRN": {
+          "full": 10,
+          "miss": 60,
+          "n": 70
+        },
+        "type/OGRNIP": {
+          "full": 70,
+          "n": 70
+        },
+        "type/PASSPORT_NUMBER": {
+          "full": 54,
+          "miss": 5,
+          "n": 70,
+          "partial": 11
+        },
+        "type/PHONE_NUMBER": {
+          "full": 70,
+          "n": 70
+        },
+        "type/SNILS": {
+          "full": 70,
+          "n": 70
+        },
+        "type/TOKEN": {
+          "full": 14,
+          "miss": 56,
+          "n": 70
+        }
+      }
+    }
+  }
+}

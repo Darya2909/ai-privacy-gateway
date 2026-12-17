@@ -1,0 +1,58 @@
+{
+  "q": {
+    "labels": {
+      "ADDRESS": 8,
+      "BANK": 16,
+      "DATE": 16,
+      "DOC": 23,
+      "EMAIL": 21,
+      "HANDLE": 4,
+      "HEALTH": 8,
+      "INDIRECT": 58,
+      "INITIAL": 10,
+      "IP": 2,
+      "NAME": 58,
+      "OTHER": 15,
+      "PHONE": 67,
+      "URL": 2
+    },
+    "sha256": "e73ff62bd4dfd943ad60b2b23b4d213bc9ab610303c0601225f55ad4912fa489",
+    "valid": true,
+    "validation": {
+      "contact_outside": 0,
+      "duplicates": 0,
+      "lines": 80,
+      "multiple": 70,
+      "positive": 70,
+      "templates": 0
+    }
+  },
+  "r": {
+    "labels": {
+      "ADDRESS": 16,
+      "BANK": 16,
+      "DATE": 13,
+      "DOC": 21,
+      "EMAIL": 15,
+      "HANDLE": 7,
+      "HEALTH": 7,
+      "INDIRECT": 37,
+      "INITIAL": 9,
+      "IP": 3,
+      "NAME": 14,
+      "OTHER": 9,
+      "PHONE": 23,
+      "URL": 4
+    },
+    "sha256": "7ca503165233808fcc74a5ed713d54f13effcf46322e07fe043d7886411d3a1c",
+    "valid": true,
+    "validation": {
+      "contact_outside": 0,
+      "duplicates": 0,
+      "lines": 80,
+      "multiple": 64,
+      "positive": 70,
+      "templates": 1
+    }
+  }
+}

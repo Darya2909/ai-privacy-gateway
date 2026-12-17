@@ -1,0 +1,5 @@
+{"odata.metadata": "Catalog_Склады", "value": [
+{"Ref_Key": "311c554b-92ef-a26a-f8bc-7a40b2312430", "Description": "Основной склад"},
+{"Ref_Key": "63ddb3aa-7635-c995-b578-0129417e6dec", "Description": "Склад фурнитуры"},
+{"Ref_Key": "eaaaa366-9379-70c1-250a-d971ae4bc831", "Description": "Шоурум"}
+]}

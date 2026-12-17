@@ -1,0 +1,18 @@
+{
+  "texts": 200,
+  "threads": 2,
+  "backend": "onednn",
+  "torch": "2.12.1+cpu",
+  "base": {
+    "median_ms": 44.775,
+    "p95_ms": 81.082
+  },
+  "base8": {
+    "median_ms": 49.116,
+    "p95_ms": 70.573
+  },
+  "base8w": {
+    "median_ms": 45.613,
+    "p95_ms": 77.284
+  }
+}

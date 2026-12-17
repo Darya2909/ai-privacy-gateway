@@ -1,0 +1,57 @@
+{
+  "freeze": "5c17b1d983425237ec34ad3e4efd5320d6ac889e1ffea123f704cea5dec67522",
+  "report": {
+    "alrosait": {
+      "passed": false,
+      "stats": {
+        "format/digits-separated": {
+          "full": 1927,
+          "miss": 4,
+          "n": 2569,
+          "partial": 638
+        },
+        "format/lower": {
+          "full": 51,
+          "miss": 2,
+          "n": 56,
+          "partial": 3
+        },
+        "format/title": {
+          "full": 2691,
+          "n": 2692,
+          "partial": 1
+        },
+        "total": {
+          "clean_changed": 493,
+          "clean_texts": 1026,
+          "correct": 108928,
+          "extra": 18150,
+          "extra_alnum": 17004,
+          "extra_texts": 1060,
+          "full": 4669,
+          "full_texts": 2870,
+          "gold": 110677,
+          "masked": 127078,
+          "miss": 6,
+          "n": 5317,
+          "partial": 642,
+          "positive_texts": 3474,
+          "texts": 4500,
+          "unmarked": 596440
+        },
+        "type/ADDRESS": {
+          "full": 1927,
+          "miss": 4,
+          "n": 2569,
+          "partial": 638
+        },
+        "type/NAME": {
+          "full": 2742,
+          "miss": 2,
+          "n": 2748,
+          "partial": 4
+        }
+      }
+    }
+  }
+}

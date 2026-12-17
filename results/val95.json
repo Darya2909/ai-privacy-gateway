@@ -1,0 +1,145 @@
+{
+  "total": {
+    "texts": 1089,
+    "correct": 26534,
+    "masked": 29070,
+    "gold": 26557,
+    "extra_texts": 246,
+    "extra_alnum": 2259,
+    "n": 2423,
+    "full": 2400,
+    "partial": 23
+  },
+  "type/REGION": {
+    "n": 133,
+    "full": 126,
+    "partial": 7
+  },
+  "format/title": {
+    "n": 673,
+    "full": 656,
+    "partial": 17
+  },
+  "type/FIRST_NAME": {
+    "n": 217,
+    "full": 216,
+    "partial": 1
+  },
+  "type/LAST_NAME": {
+    "n": 173,
+    "full": 171,
+    "partial": 2
+  },
+  "format/upper": {
+    "n": 223,
+    "full": 223
+  },
+  "format/lower": {
+    "n": 324,
+    "full": 320,
+    "partial": 4
+  },
+  "type/EMAIL": {
+    "n": 128,
+    "full": 126,
+    "partial": 2
+  },
+  "type/STREET": {
+    "n": 159,
+    "full": 159
+  },
+  "format/mixed": {
+    "n": 316,
+    "full": 315,
+    "partial": 1
+  },
+  "type/HOUSE": {
+    "n": 135,
+    "full": 135
+  },
+  "format/digits-separated": {
+    "n": 414,
+    "full": 413,
+    "partial": 1
+  },
+  "type/CITY": {
+    "n": 188,
+    "full": 185,
+    "partial": 3
+  },
+  "type/DISTRICT": {
+    "n": 124,
+    "full": 119,
+    "partial": 5
+  },
+  "type/PHONE": {
+    "n": 155,
+    "full": 154,
+    "partial": 1
+  },
+  "type/URL": {
+    "n": 137,
+    "full": 137
+  },
+  "format/digits-compact": {
+    "n": 473,
+    "full": 473
+  },
+  "type/COUNTRY": {
+    "n": 136,
+    "full": 135,
+    "partial": 1
+  },
+  "type/IP_ADDRESS": {
+    "n": 62,
+    "full": 62
+  },
+  "type/MIDDLE_NAME": {
+    "n": 114,
+    "full": 113,
+    "partial": 1
+  },
+  "type/INN": {
+    "n": 48,
+    "full": 48
+  },
+  "type/PASSPORT": {
+    "n": 127,
+    "full": 127
+  },
+  "type/OMS": {
+    "n": 50,
+    "full": 50
+  },
+  "type/BIRTH_CERTIFICATE": {
+    "n": 85,
+    "full": 85
+  },
+  "type/CREDIT_CARD": {
+    "n": 41,
+    "full": 41
+  },
+  "type/SNILS": {
+    "n": 65,
+    "full": 65
+  },
+  "type/MILITARY_ID": {
+    "n": 81,
+    "full": 81
+  },
+  "type/DRIVER_LICENSE": {
+    "n": 65,
+    "full": 65
+  },
+  "strict_threshold_005": {
+    "texts": 1089,
+    "correct": 26534,
+    "masked": 28818,
+    "gold": 26557,
+    "extra_texts": 220,
+    "extra_alnum": 2023,
+    "n": 2423,
+    "full": 2400,
+    "partial": 23
+  }
+}

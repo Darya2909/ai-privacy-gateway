@@ -1,0 +1,243 @@
+{
+  "train": {
+    "raw": 17137,
+    "unavailable_for_templates": 1429
+  },
+  "test": {
+    "raw": 2841,
+    "unavailable_for_templates": 0
+  },
+  "weak_v2": {
+    "n": 1900,
+    "negative": 0,
+    "labels": {
+      "doc number": 971,
+      "passport": 934,
+      "url": 350,
+      "person": 169,
+      "snils": 67,
+      "phone": 78,
+      "inn": 155,
+      "email": 44
+    },
+    "issues": {
+      "contact_outside": 0
+    },
+    "repeats": 13,
+    "templates": 160,
+    "overlaps": {
+      "train": {
+        "texts": 0,
+        "templates": 3,
+        "values": 17
+      },
+      "test": {
+        "texts": 0,
+        "templates": 8,
+        "values": 10
+      },
+      "previous": {
+        "texts": 0,
+        "templates": 0,
+        "values": 0
+      }
+    }
+  },
+  "domain": {
+    "n": 323,
+    "negative": 0,
+    "labels": {
+      "organization": 121,
+      "group code": 192,
+      "phone": 218,
+      "email": 75,
+      "person": 40,
+      "url": 105
+    },
+    "issues": {
+      "contact_outside": 0
+    },
+    "repeats": 0,
+    "templates": 110,
+    "overlaps": {
+      "train": {
+        "texts": 0,
+        "templates": 0,
+        "values": 9
+      },
+      "test": {
+        "texts": 0,
+        "templates": 0,
+        "values": 5
+      },
+      "previous": {
+        "texts": 0,
+        "templates": 0,
+        "values": 0
+      },
+      "weak_v2": {
+        "texts": 0,
+        "templates": 0,
+        "values": 0
+      }
+    }
+  },
+  "alrosait": {
+    "n": 4500,
+    "negative": 1026,
+    "labels": {
+      "ADDRESS": 2569,
+      "NAME": 2748
+    },
+    "issues": {
+      "ambiguous_labels": 280,
+      "contact_outside": 177
+    },
+    "repeats": 0,
+    "templates": 4498,
+    "overlaps": {
+      "train": {
+        "texts": 0,
+        "templates": 0,
+        "values": 53
+      },
+      "test": {
+        "texts": 0,
+        "templates": 0,
+        "values": 10
+      },
+      "previous": {
+        "texts": 0,
+        "templates": 0,
+        "values": 0
+      },
+      "weak_v2": {
+        "texts": 0,
+        "templates": 0,
+        "values": 0
+      },
+      "domain": {
+        "texts": 0,
+        "templates": 0,
+        "values": 2
+      }
+    }
+  },
+  "hive_domain": {
+    "n": 900,
+    "negative": 378,
+    "labels": {
+      "NAME": 158,
+      "PHONE_NUMBER": 147,
+      "EMAIL": 103,
+      "BANK_CARD_NUMBER": 22,
+      "ADDRESS": 106,
+      "INN": 48,
+      "KPP": 24,
+      "OGRNIP": 17,
+      "OGRN": 23,
+      "PASSPORT_NUMBER": 50,
+      "SNILS": 27,
+      "CVC": 7,
+      "TOKEN": 25
+    },
+    "issues": {
+      "contact_outside": 0
+    },
+    "repeats": 1,
+    "templates": 889,
+    "overlaps": {
+      "train": {
+        "texts": 0,
+        "templates": 4,
+        "values": 41
+      },
+      "test": {
+        "texts": 0,
+        "templates": 4,
+        "values": 11
+      },
+      "previous": {
+        "texts": 0,
+        "templates": 0,
+        "values": 18
+      },
+      "weak_v2": {
+        "texts": 0,
+        "templates": 0,
+        "values": 0
+      },
+      "domain": {
+        "texts": 0,
+        "templates": 0,
+        "values": 2
+      },
+      "alrosait": {
+        "texts": 0,
+        "templates": 1,
+        "values": 1
+      }
+    }
+  },
+  "hive_entity": {
+    "n": 910,
+    "negative": 0,
+    "labels": {
+      "ADDRESS": 70,
+      "BANK_CARD_NUMBER": 70,
+      "CVC": 70,
+      "EMAIL": 70,
+      "INN": 70,
+      "KPP": 70,
+      "NAME": 70,
+      "OGRN": 70,
+      "OGRNIP": 70,
+      "PASSPORT_NUMBER": 70,
+      "PHONE_NUMBER": 70,
+      "SNILS": 70,
+      "TOKEN": 70
+    },
+    "issues": {
+      "contact_outside": 0
+    },
+    "repeats": 0,
+    "templates": 910,
+    "overlaps": {
+      "train": {
+        "texts": 0,
+        "templates": 3,
+        "values": 12
+      },
+      "test": {
+        "texts": 0,
+        "templates": 0,
+        "values": 1
+      },
+      "previous": {
+        "texts": 0,
+        "templates": 0,
+        "values": 3
+      },
+      "weak_v2": {
+        "texts": 0,
+        "templates": 0,
+        "values": 0
+      },
+      "domain": {
+        "texts": 0,
+        "templates": 0,
+        "values": 0
+      },
+      "alrosait": {
+        "texts": 0,
+        "templates": 0,
+        "values": 0
+      },
+      "hive_domain": {
+        "texts": 0,
+        "templates": 0,
+        "values": 19
+      }
+    }
+  }
+}

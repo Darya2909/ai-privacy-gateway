@@ -1,0 +1,45 @@
+{
+  "alrosait": {
+    "local_texts": 0,
+    "token_forms": 0,
+    "token_texts": 0,
+    "values": 53
+  },
+  "domain": {
+    "local_texts": 0,
+    "token_forms": 0,
+    "token_texts": 0,
+    "values": 9
+  },
+  "hive_domain": {
+    "local_texts": 0,
+    "token_forms": 4,
+    "token_texts": 0,
+    "values": 42
+  },
+  "hive_entity": {
+    "local_texts": 0,
+    "token_forms": 3,
+    "token_texts": 0,
+    "values": 12
+  },
+  "o": {
+    "local_texts": 0,
+    "token_forms": 0,
+    "token_texts": 0,
+    "values": 6
+  },
+  "p": {
+    "local_texts": 0,
+    "token_forms": 0,
+    "token_texts": 0,
+    "values": 2
+  },
+  "training_rows": 17137,
+  "weak_v2": {
+    "local_texts": 0,
+    "token_forms": 3,
+    "token_texts": 0,
+    "values": 17
+  }
+}

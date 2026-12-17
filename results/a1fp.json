@@ -1,0 +1,61 @@
+{
+  "name": "a1fp",
+  "median_ms": 53.534,
+  "p95_ms": 120.106,
+  "stats": {
+    "public_alone": {
+      "texts": 2839,
+      "correct_chars": 41560,
+      "masked_chars": 46681,
+      "gold_chars": 60224,
+      "all": 5601,
+      "all_full": 4100
+    },
+    "public_combined": {
+      "texts": 2839,
+      "correct_chars": 45878,
+      "masked_chars": 53198,
+      "gold_chars": 60224,
+      "all": 5601,
+      "all_full": 4382
+    },
+    "questions_alone": {
+      "texts": 6,
+      "correct_chars": 26,
+      "masked_chars": 26,
+      "gold_chars": 26,
+      "all": 2,
+      "all_full": 2
+    },
+    "questions_combined": {
+      "texts": 6,
+      "correct_chars": 26,
+      "masked_chars": 26,
+      "gold_chars": 26,
+      "all": 2,
+      "all_full": 2
+    },
+    "messages_alone": {
+      "texts": 3036,
+      "Адрес": 583,
+      "Адрес_full": 583,
+      "ЭлектроннаяПочта": 672,
+      "ЭлектроннаяПочта_full": 672,
+      "Телефон": 196,
+      "Телефон_full": 196,
+      "Description": 9,
+      "Description_full": 9
+    },
+    "messages_combined": {
+      "texts": 3036,
+      "Адрес": 583,
+      "Адрес_full": 583,
+      "ЭлектроннаяПочта": 672,
+      "ЭлектроннаяПочта_full": 672,
+      "Телефон": 196,
+      "Телефон_full": 196,
+      "Description": 9,
+      "Description_full": 9
+    }
+  }
+}

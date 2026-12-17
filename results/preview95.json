@@ -1,0 +1,176 @@
+{
+  "stats": {
+    "total": {
+      "texts": 2841,
+      "positive_texts": 2470,
+      "full_texts": 2353,
+      "clean_texts": 371,
+      "clean_changed": 28,
+      "unmarked": 412746,
+      "extra": 3005,
+      "correct": 59012,
+      "masked": 62017,
+      "gold": 60394,
+      "extra_texts": 383,
+      "extra_alnum": 2484,
+      "n": 5614,
+      "full": 5446,
+      "partial": 56,
+      "miss": 112
+    },
+    "type/STREET": {
+      "n": 171,
+      "full": 165,
+      "partial": 4,
+      "miss": 2
+    },
+    "format/upper": {
+      "n": 518,
+      "full": 508,
+      "miss": 10
+    },
+    "type/HOUSE": {
+      "n": 163,
+      "full": 157,
+      "miss": 2,
+      "partial": 4
+    },
+    "format/digits-separated": {
+      "n": 884,
+      "full": 870,
+      "miss": 2,
+      "partial": 12
+    },
+    "type/CITY": {
+      "n": 339,
+      "full": 319,
+      "partial": 4,
+      "miss": 16
+    },
+    "type/COUNTRY": {
+      "n": 242,
+      "full": 232,
+      "miss": 9,
+      "partial": 1
+    },
+    "format/title": {
+      "n": 1724,
+      "full": 1635,
+      "partial": 22,
+      "miss": 67
+    },
+    "type/PHONE": {
+      "n": 173,
+      "full": 172,
+      "partial": 1
+    },
+    "type/URL": {
+      "n": 206,
+      "full": 199,
+      "partial": 5,
+      "miss": 2
+    },
+    "type/REGION": {
+      "n": 176,
+      "full": 167,
+      "miss": 9
+    },
+    "format/mixed": {
+      "n": 282,
+      "full": 272,
+      "partial": 6,
+      "miss": 4
+    },
+    "type/BIRTH_CERTIFICATE": {
+      "n": 341,
+      "full": 339,
+      "miss": 1,
+      "partial": 1
+    },
+    "type/IP_ADDRESS": {
+      "n": 155,
+      "full": 153,
+      "partial": 1,
+      "miss": 1
+    },
+    "format/digits-compact": {
+      "n": 1735,
+      "full": 1713,
+      "partial": 6,
+      "miss": 16
+    },
+    "type/CREDIT_CARD": {
+      "n": 203,
+      "full": 199,
+      "partial": 3,
+      "miss": 1
+    },
+    "type/FIRST_NAME": {
+      "n": 499,
+      "full": 470,
+      "miss": 22,
+      "partial": 7
+    },
+    "type/MIDDLE_NAME": {
+      "n": 308,
+      "full": 301,
+      "partial": 7
+    },
+    "type/DRIVER_LICENSE": {
+      "n": 371,
+      "full": 371
+    },
+    "type/PASSPORT": {
+      "n": 494,
+      "full": 485,
+      "miss": 8,
+      "partial": 1
+    },
+    "format/lower": {
+      "n": 471,
+      "full": 448,
+      "partial": 10,
+      "miss": 13
+    },
+    "type/LAST_NAME": {
+      "n": 457,
+      "full": 427,
+      "miss": 28,
+      "partial": 2
+    },
+    "type/INN": {
+      "n": 263,
+      "full": 259,
+      "miss": 3,
+      "partial": 1
+    },
+    "type/DISTRICT": {
+      "n": 161,
+      "full": 154,
+      "partial": 4,
+      "miss": 3
+    },
+    "type/OMS": {
+      "n": 170,
+      "full": 169,
+      "partial": 1
+    },
+    "type/SNILS": {
+      "n": 223,
+      "full": 216,
+      "partial": 2,
+      "miss": 5
+    },
+    "type/MILITARY_ID": {
+      "n": 278,
+      "full": 277,
+      "partial": 1
+    },
+    "type/EMAIL": {
+      "n": 221,
+      "full": 215,
+      "partial": 6
+    }
+  },
+  "passed": true
+}

@@ -1,0 +1,213 @@
+{
+  "x": {
+    "before": {
+      "format/digits-compact": {
+        "full": 46,
+        "miss": 2,
+        "n": 48
+      },
+      "format/digits-separated": {
+        "full": 30,
+        "n": 30
+      },
+      "format/lower": {
+        "full": 28,
+        "miss": 3,
+        "n": 32,
+        "partial": 1
+      },
+      "format/mixed": {
+        "full": 1,
+        "miss": 1,
+        "n": 3,
+        "partial": 1
+      },
+      "format/title": {
+        "full": 35,
+        "n": 35
+      },
+      "total": {
+        "clean_changed": 1,
+        "clean_texts": 10,
+        "correct": 2980,
+        "extra": 85,
+        "extra_alnum": 83,
+        "extra_texts": 8,
+        "full": 140,
+        "full_texts": 62,
+        "gold": 3163,
+        "masked": 3065,
+        "miss": 6,
+        "n": 148,
+        "partial": 2,
+        "positive_texts": 70,
+        "texts": 80,
+        "unmarked": 2922
+      },
+      "type/ADDRESS": {
+        "full": 4,
+        "n": 4
+      },
+      "type/BANK": {
+        "full": 3,
+        "n": 3
+      },
+      "type/DATE": {
+        "full": 3,
+        "n": 3
+      },
+      "type/DOC": {
+        "full": 17,
+        "miss": 2,
+        "n": 19
+      },
+      "type/EMAIL": {
+        "full": 18,
+        "n": 18
+      },
+      "type/HANDLE": {
+        "full": 5,
+        "n": 5
+      },
+      "type/INDIRECT": {
+        "full": 29,
+        "miss": 4,
+        "n": 35,
+        "partial": 2
+      },
+      "type/INITIAL": {
+        "full": 3,
+        "n": 3
+      },
+      "type/IP": {
+        "full": 1,
+        "n": 1
+      },
+      "type/NAME": {
+        "full": 32,
+        "n": 32
+      },
+      "type/OTHER": {
+        "full": 3,
+        "n": 3
+      },
+      "type/PHONE": {
+        "full": 20,
+        "n": 20
+      },
+      "type/URL": {
+        "full": 2,
+        "n": 2
+      }
+    },
+    "changes": {
+      "indirect_gained": 5,
+      "indirect_lost": 0,
+      "positive_gained": 7,
+      "positive_lost": 0
+    }
+  },
+  "y": {
+    "before": {
+      "format/digits-compact": {
+        "full": 27,
+        "miss": 1,
+        "n": 28
+      },
+      "format/digits-separated": {
+        "full": 43,
+        "n": 43
+      },
+      "format/lower": {
+        "full": 24,
+        "miss": 8,
+        "n": 33,
+        "partial": 1
+      },
+      "format/mixed": {
+        "full": 1,
+        "n": 2,
+        "partial": 1
+      },
+      "format/title": {
+        "full": 42,
+        "n": 42
+      },
+      "total": {
+        "clean_changed": 0,
+        "clean_texts": 10,
+        "correct": 2657,
+        "extra": 75,
+        "extra_alnum": 72,
+        "extra_texts": 7,
+        "full": 137,
+        "full_texts": 59,
+        "gold": 3053,
+        "masked": 2732,
+        "miss": 9,
+        "n": 148,
+        "partial": 2,
+        "positive_texts": 70,
+        "texts": 80,
+        "unmarked": 2889
+      },
+      "type/ADDRESS": {
+        "full": 6,
+        "n": 6
+      },
+      "type/BANK": {
+        "full": 5,
+        "n": 5
+      },
+      "type/DATE": {
+        "full": 3,
+        "miss": 1,
+        "n": 4
+      },
+      "type/DOC": {
+        "full": 18,
+        "n": 18
+      },
+      "type/EMAIL": {
+        "full": 11,
+        "n": 11
+      },
+      "type/HANDLE": {
+        "full": 2,
+        "n": 2
+      },
+      "type/INDIRECT": {
+        "full": 25,
+        "miss": 8,
+        "n": 35,
+        "partial": 2
+      },
+      "type/INITIAL": {
+        "full": 3,
+        "n": 3
+      },
+      "type/IP": {
+        "full": 1,
+        "n": 1
+      },
+      "type/NAME": {
+        "full": 39,
+        "n": 39
+      },
+      "type/PHONE": {
+        "full": 23,
+        "n": 23
+      },
+      "type/URL": {
+        "full": 1,
+        "n": 1
+      }
+    },
+    "changes": {
+      "indirect_gained": 8,
+      "indirect_lost": 0,
+      "positive_gained": 9,
+      "positive_lost": 0
+    }
+  }
+}

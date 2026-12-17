@@ -1,0 +1,1869 @@
+{
+  "freeze": "5c17b1d983425237ec34ad3e4efd5320d6ac889e1ffea123f704cea5dec67522",
+  "report": {
+    "a": {
+      "passed": true,
+      "stats": {
+        "format/digits-compact": {
+          "full": 25,
+          "n": 25
+        },
+        "format/digits-separated": {
+          "full": 42,
+          "n": 42
+        },
+        "format/lower": {
+          "full": 31,
+          "n": 31
+        },
+        "format/mixed": {
+          "full": 1,
+          "n": 1
+        },
+        "format/title": {
+          "full": 29,
+          "n": 29
+        },
+        "format/upper": {
+          "full": 7,
+          "n": 7
+        },
+        "total": {
+          "clean_changed": 0,
+          "clean_texts": 10,
+          "correct": 2862,
+          "extra": 63,
+          "extra_alnum": 47,
+          "extra_texts": 21,
+          "full": 135,
+          "full_texts": 70,
+          "gold": 2862,
+          "masked": 2925,
+          "n": 135,
+          "positive_texts": 70,
+          "texts": 80,
+          "unmarked": 4607
+        },
+        "type/ADDRESS": {
+          "full": 13,
+          "n": 13
+        },
+        "type/BANK": {
+          "full": 8,
+          "n": 8
+        },
+        "type/DATE": {
+          "full": 8,
+          "n": 8
+        },
+        "type/DOC": {
+          "full": 10,
+          "n": 10
+        },
+        "type/EMAIL": {
+          "full": 12,
+          "n": 12
+        },
+        "type/HANDLE": {
+          "full": 7,
+          "n": 7
+        },
+        "type/HEALTH": {
+          "full": 7,
+          "n": 7
+        },
+        "type/INDIRECT": {
+          "full": 8,
+          "n": 8
+        },
+        "type/INITIAL": {
+          "full": 7,
+          "n": 7
+        },
+        "type/IP": {
+          "full": 4,
+          "n": 4
+        },
+        "type/NAME": {
+          "full": 29,
+          "n": 29
+        },
+        "type/OTHER": {
+          "full": 5,
+          "n": 5
+        },
+        "type/PHONE": {
+          "full": 13,
+          "n": 13
+        },
+        "type/URL": {
+          "full": 4,
+          "n": 4
+        }
+      }
+    },
+    "b": {
+      "passed": true,
+      "stats": {
+        "format/digits-compact": {
+          "full": 17,
+          "n": 17
+        },
+        "format/digits-separated": {
+          "full": 24,
+          "n": 24
+        },
+        "format/lower": {
+          "full": 21,
+          "n": 21
+        },
+        "format/title": {
+          "full": 13,
+          "n": 13
+        },
+        "format/upper": {
+          "full": 3,
+          "n": 3
+        },
+        "total": {
+          "clean_changed": 0,
+          "clean_texts": 10,
+          "correct": 1653,
+          "extra": 59,
+          "extra_alnum": 57,
+          "extra_texts": 6,
+          "full": 78,
+          "full_texts": 70,
+          "gold": 1653,
+          "masked": 1712,
+          "n": 78,
+          "positive_texts": 70,
+          "texts": 80,
+          "unmarked": 3187
+        },
+        "type/ADDRESS": {
+          "full": 8,
+          "n": 8
+        },
+        "type/BANK": {
+          "full": 6,
+          "n": 6
+        },
+        "type/DATE": {
+          "full": 6,
+          "n": 6
+        },
+        "type/DOC": {
+          "full": 5,
+          "n": 5
+        },
+        "type/EMAIL": {
+          "full": 6,
+          "n": 6
+        },
+        "type/HANDLE": {
+          "full": 4,
+          "n": 4
+        },
+        "type/HEALTH": {
+          "full": 6,
+          "n": 6
+        },
+        "type/INDIRECT": {
+          "full": 6,
+          "n": 6
+        },
+        "type/INITIAL": {
+          "full": 3,
+          "n": 3
+        },
+        "type/IP": {
+          "full": 2,
+          "n": 2
+        },
+        "type/NAME": {
+          "full": 13,
+          "n": 13
+        },
+        "type/OTHER": {
+          "full": 2,
+          "n": 2
+        },
+        "type/PHONE": {
+          "full": 5,
+          "n": 5
+        },
+        "type/URL": {
+          "full": 6,
+          "n": 6
+        }
+      }
+    },
+    "c": {
+      "passed": true,
+      "stats": {
+        "format/digits-compact": {
+          "full": 18,
+          "n": 18
+        },
+        "format/digits-separated": {
+          "full": 35,
+          "n": 36,
+          "partial": 1
+        },
+        "format/lower": {
+          "full": 24,
+          "n": 24
+        },
+        "format/mixed": {
+          "full": 1,
+          "n": 1
+        },
+        "format/title": {
+          "full": 24,
+          "n": 24
+        },
+        "format/upper": {
+          "full": 4,
+          "n": 4
+        },
+        "total": {
+          "clean_changed": 0,
+          "clean_texts": 10,
+          "correct": 2171,
+          "extra": 79,
+          "extra_alnum": 77,
+          "extra_texts": 10,
+          "full": 106,
+          "full_texts": 69,
+          "gold": 2174,
+          "masked": 2250,
+          "n": 107,
+          "partial": 1,
+          "positive_texts": 70,
+          "texts": 80,
+          "unmarked": 3881
+        },
+        "type/ADDRESS": {
+          "full": 7,
+          "n": 8,
+          "partial": 1
+        },
+        "type/BANK": {
+          "full": 8,
+          "n": 8
+        },
+        "type/DATE": {
+          "full": 5,
+          "n": 5
+        },
+        "type/DOC": {
+          "full": 17,
+          "n": 17
+        },
+        "type/EMAIL": {
+          "full": 7,
+          "n": 7
+        },
+        "type/HANDLE": {
+          "full": 4,
+          "n": 4
+        },
+        "type/HEALTH": {
+          "full": 10,
+          "n": 10
+        },
+        "type/INDIRECT": {
+          "full": 5,
+          "n": 5
+        },
+        "type/INITIAL": {
+          "full": 4,
+          "n": 4
+        },
+        "type/IP": {
+          "full": 2,
+          "n": 2
+        },
+        "type/NAME": {
+          "full": 24,
+          "n": 24
+        },
+        "type/OTHER": {
+          "full": 3,
+          "n": 3
+        },
+        "type/PHONE": {
+          "full": 8,
+          "n": 8
+        },
+        "type/URL": {
+          "full": 2,
+          "n": 2
+        }
+      }
+    },
+    "challenge": {
+      "passed": true,
+      "stats": {
+        "format/digits-compact": {
+          "full": 6,
+          "n": 6
+        },
+        "format/digits-separated": {
+          "full": 7,
+          "n": 7
+        },
+        "format/lower": {
+          "full": 7,
+          "n": 7
+        },
+        "format/title": {
+          "full": 12,
+          "n": 12
+        },
+        "total": {
+          "clean_changed": 0,
+          "clean_texts": 4,
+          "correct": 517,
+          "extra": 2,
+          "extra_alnum": 2,
+          "extra_texts": 1,
+          "full": 32,
+          "full_texts": 32,
+          "gold": 517,
+          "masked": 519,
+          "n": 32,
+          "positive_texts": 32,
+          "texts": 36,
+          "unmarked": 633
+        },
+        "type/ADDRESS": {
+          "full": 3,
+          "n": 3
+        },
+        "type/BANK": {
+          "full": 3,
+          "n": 3
+        },
+        "type/CASE": {
+          "full": 4,
+          "n": 4
+        },
+        "type/CONTACT": {
+          "full": 3,
+          "n": 3
+        },
+        "type/DOC": {
+          "full": 4,
+          "n": 4
+        },
+        "type/HEALTH": {
+          "full": 3,
+          "n": 3
+        },
+        "type/INDIRECT": {
+          "full": 3,
+          "n": 3
+        },
+        "type/INITIAL": {
+          "full": 3,
+          "n": 3
+        },
+        "type/THIRD": {
+          "full": 3,
+          "n": 3
+        },
+        "type/TYPO": {
+          "full": 3,
+          "n": 3
+        }
+      }
+    },
+    "d": {
+      "passed": true,
+      "stats": {
+        "format/digits-compact": {
+          "full": 11,
+          "n": 11
+        },
+        "format/digits-separated": {
+          "full": 34,
+          "n": 34
+        },
+        "format/lower": {
+          "full": 30,
+          "n": 30
+        },
+        "format/mixed": {
+          "full": 3,
+          "n": 3
+        },
+        "format/title": {
+          "full": 35,
+          "n": 35
+        },
+        "format/upper": {
+          "full": 2,
+          "n": 2
+        },
+        "total": {
+          "clean_changed": 1,
+          "clean_texts": 10,
+          "correct": 2364,
+          "extra": 62,
+          "extra_alnum": 41,
+          "extra_texts": 23,
+          "full": 115,
+          "full_texts": 70,
+          "gold": 2364,
+          "masked": 2426,
+          "n": 115,
+          "positive_texts": 70,
+          "texts": 80,
+          "unmarked": 5134
+        },
+        "type/ADDRESS": {
+          "full": 6,
+          "n": 6
+        },
+        "type/BANK": {
+          "full": 4,
+          "n": 4
+        },
+        "type/DATE": {
+          "full": 5,
+          "n": 5
+        },
+        "type/DOC": {
+          "full": 4,
+          "n": 4
+        },
+        "type/EMAIL": {
+          "full": 14,
+          "n": 14
+        },
+        "type/HANDLE": {
+          "full": 2,
+          "n": 2
+        },
+        "type/HEALTH": {
+          "full": 7,
+          "n": 7
+        },
+        "type/INDIRECT": {
+          "full": 12,
+          "n": 12
+        },
+        "type/INITIAL": {
+          "full": 2,
+          "n": 2
+        },
+        "type/IP": {
+          "full": 2,
+          "n": 2
+        },
+        "type/NAME": {
+          "full": 35,
+          "n": 35
+        },
+        "type/OTHER": {
+          "full": 3,
+          "n": 3
+        },
+        "type/PHONE": {
+          "full": 17,
+          "n": 17
+        },
+        "type/URL": {
+          "full": 2,
+          "n": 2
+        }
+      }
+    },
+    "e": {
+      "passed": true,
+      "stats": {
+        "format/digits-compact": {
+          "full": 21,
+          "n": 21
+        },
+        "format/digits-separated": {
+          "full": 43,
+          "n": 43
+        },
+        "format/lower": {
+          "full": 35,
+          "n": 35
+        },
+        "format/title": {
+          "full": 19,
+          "n": 19
+        },
+        "format/upper": {
+          "full": 8,
+          "n": 8
+        },
+        "total": {
+          "clean_changed": 0,
+          "clean_texts": 10,
+          "correct": 2862,
+          "extra": 54,
+          "extra_alnum": 39,
+          "extra_texts": 16,
+          "full": 126,
+          "full_texts": 70,
+          "gold": 2862,
+          "masked": 2916,
+          "n": 126,
+          "positive_texts": 70,
+          "texts": 80,
+          "unmarked": 2767
+        },
+        "type/ADDRESS": {
+          "full": 13,
+          "n": 13
+        },
+        "type/BANK": {
+          "full": 8,
+          "n": 8
+        },
+        "type/DATE": {
+          "full": 4,
+          "n": 4
+        },
+        "type/DOC": {
+          "full": 9,
+          "n": 9
+        },
+        "type/EMAIL": {
+          "full": 10,
+          "n": 10
+        },
+        "type/HANDLE": {
+          "full": 7,
+          "n": 7
+        },
+        "type/HEALTH": {
+          "full": 12,
+          "n": 12
+        },
+        "type/INDIRECT": {
+          "full": 9,
+          "n": 9
+        },
+        "type/INITIAL": {
+          "full": 8,
+          "n": 8
+        },
+        "type/IP": {
+          "full": 4,
+          "n": 4
+        },
+        "type/NAME": {
+          "full": 19,
+          "n": 19
+        },
+        "type/OTHER": {
+          "full": 6,
+          "n": 6
+        },
+        "type/PHONE": {
+          "full": 11,
+          "n": 11
+        },
+        "type/URL": {
+          "full": 6,
+          "n": 6
+        }
+      }
+    },
+    "f": {
+      "passed": true,
+      "stats": {
+        "format/digits-compact": {
+          "full": 42,
+          "miss": 2,
+          "n": 44
+        },
+        "format/digits-separated": {
+          "full": 69,
+          "n": 69
+        },
+        "format/lower": {
+          "full": 77,
+          "n": 77
+        },
+        "format/mixed": {
+          "full": 2,
+          "n": 2
+        },
+        "format/title": {
+          "full": 90,
+          "n": 90
+        },
+        "format/upper": {
+          "full": 9,
+          "n": 9
+        },
+        "total": {
+          "clean_changed": 1,
+          "clean_texts": 10,
+          "correct": 5105,
+          "extra": 136,
+          "extra_alnum": 55,
+          "extra_texts": 57,
+          "full": 289,
+          "full_texts": 68,
+          "gold": 5113,
+          "masked": 5241,
+          "miss": 2,
+          "n": 291,
+          "positive_texts": 70,
+          "texts": 80,
+          "unmarked": 3975
+        },
+        "type/ADDRESS": {
+          "full": 30,
+          "n": 30
+        },
+        "type/BANK": {
+          "full": 9,
+          "n": 9
+        },
+        "type/DATE": {
+          "full": 18,
+          "n": 18
+        },
+        "type/DOC": {
+          "full": 7,
+          "n": 7
+        },
+        "type/EMAIL": {
+          "full": 20,
+          "n": 20
+        },
+        "type/HANDLE": {
+          "full": 11,
+          "n": 11
+        },
+        "type/HEALTH": {
+          "full": 37,
+          "n": 37
+        },
+        "type/INDIRECT": {
+          "full": 6,
+          "n": 6
+        },
+        "type/INITIAL": {
+          "full": 9,
+          "n": 9
+        },
+        "type/IP": {
+          "full": 6,
+          "n": 6
+        },
+        "type/NAME": {
+          "full": 90,
+          "n": 90
+        },
+        "type/OTHER": {
+          "full": 8,
+          "miss": 2,
+          "n": 10
+        },
+        "type/PHONE": {
+          "full": 30,
+          "n": 30
+        },
+        "type/URL": {
+          "full": 8,
+          "n": 8
+        }
+      }
+    },
+    "final": {
+      "passed": true,
+      "stats": {
+        "format/digits-compact": {
+          "full": 10,
+          "n": 10
+        },
+        "format/digits-separated": {
+          "full": 17,
+          "n": 17
+        },
+        "format/lower": {
+          "full": 13,
+          "n": 13
+        },
+        "format/title": {
+          "full": 18,
+          "n": 18
+        },
+        "total": {
+          "clean_changed": 0,
+          "clean_texts": 10,
+          "correct": 971,
+          "extra": 35,
+          "extra_alnum": 33,
+          "extra_texts": 5,
+          "full": 58,
+          "full_texts": 50,
+          "gold": 971,
+          "masked": 1006,
+          "n": 58,
+          "positive_texts": 50,
+          "texts": 60,
+          "unmarked": 1804
+        },
+        "type/ADDRESS": {
+          "full": 7,
+          "n": 7
+        },
+        "type/BANK": {
+          "full": 4,
+          "n": 4
+        },
+        "type/CONTACT": {
+          "full": 10,
+          "n": 10
+        },
+        "type/DOC": {
+          "full": 7,
+          "n": 7
+        },
+        "type/HEALTH": {
+          "full": 5,
+          "n": 5
+        },
+        "type/INDIRECT": {
+          "full": 5,
+          "n": 5
+        },
+        "type/INITIAL": {
+          "full": 3,
+          "n": 3
+        },
+        "type/IP": {
+          "full": 1,
+          "n": 1
+        },
+        "type/NAME": {
+          "full": 9,
+          "n": 9
+        },
+        "type/THIRD": {
+          "full": 5,
+          "n": 5
+        },
+        "type/TYPO": {
+          "full": 1,
+          "n": 1
+        },
+        "type/URL": {
+          "full": 1,
+          "n": 1
+        }
+      }
+    },
+    "freeform": {
+      "passed": true,
+      "stats": {
+        "format/digits-compact": {
+          "full": 13,
+          "n": 13
+        },
+        "format/digits-separated": {
+          "full": 14,
+          "n": 14
+        },
+        "format/lower": {
+          "full": 13,
+          "n": 13
+        },
+        "format/title": {
+          "full": 22,
+          "n": 22
+        },
+        "total": {
+          "clean_changed": 0,
+          "clean_texts": 10,
+          "correct": 1003,
+          "extra": 13,
+          "extra_alnum": 11,
+          "extra_texts": 4,
+          "full": 62,
+          "full_texts": 56,
+          "gold": 1003,
+          "masked": 1016,
+          "n": 62,
+          "positive_texts": 56,
+          "texts": 66,
+          "unmarked": 1952
+        },
+        "type/ADDRESS": {
+          "full": 7,
+          "n": 7
+        },
+        "type/BANK": {
+          "full": 4,
+          "n": 4
+        },
+        "type/CASE": {
+          "full": 9,
+          "n": 9
+        },
+        "type/CONTACT": {
+          "full": 9,
+          "n": 9
+        },
+        "type/DOC": {
+          "full": 6,
+          "n": 6
+        },
+        "type/HEALTH": {
+          "full": 6,
+          "n": 6
+        },
+        "type/INDIRECT": {
+          "full": 5,
+          "n": 5
+        },
+        "type/INITIAL": {
+          "full": 4,
+          "n": 4
+        },
+        "type/IP": {
+          "full": 2,
+          "n": 2
+        },
+        "type/THIRD": {
+          "full": 7,
+          "n": 7
+        },
+        "type/TYPO": {
+          "full": 2,
+          "n": 2
+        },
+        "type/URL": {
+          "full": 1,
+          "n": 1
+        }
+      }
+    },
+    "g": {
+      "passed": true,
+      "stats": {
+        "format/digits-compact": {
+          "full": 33,
+          "n": 33
+        },
+        "format/digits-separated": {
+          "full": 68,
+          "n": 68
+        },
+        "format/lower": {
+          "full": 54,
+          "miss": 1,
+          "n": 55
+        },
+        "format/mixed": {
+          "full": 4,
+          "n": 4
+        },
+        "format/title": {
+          "full": 45,
+          "n": 45
+        },
+        "format/upper": {
+          "full": 10,
+          "n": 10
+        },
+        "total": {
+          "clean_changed": 1,
+          "clean_texts": 10,
+          "correct": 4075,
+          "extra": 179,
+          "extra_alnum": 146,
+          "extra_texts": 37,
+          "full": 214,
+          "full_texts": 69,
+          "gold": 4142,
+          "masked": 4254,
+          "miss": 1,
+          "n": 215,
+          "positive_texts": 70,
+          "texts": 80,
+          "unmarked": 4226
+        },
+        "type/ADDRESS": {
+          "full": 21,
+          "n": 21
+        },
+        "type/BANK": {
+          "full": 15,
+          "n": 15
+        },
+        "type/DATE": {
+          "full": 19,
+          "n": 19
+        },
+        "type/DOC": {
+          "full": 14,
+          "n": 14
+        },
+        "type/EMAIL": {
+          "full": 18,
+          "n": 18
+        },
+        "type/HANDLE": {
+          "full": 11,
+          "n": 11
+        },
+        "type/HEALTH": {
+          "full": 19,
+          "n": 19
+        },
+        "type/INDIRECT": {
+          "full": 11,
+          "miss": 1,
+          "n": 12
+        },
+        "type/INITIAL": {
+          "full": 10,
+          "n": 10
+        },
+        "type/IP": {
+          "full": 5,
+          "n": 5
+        },
+        "type/NAME": {
+          "full": 45,
+          "n": 45
+        },
+        "type/OTHER": {
+          "full": 1,
+          "n": 1
+        },
+        "type/PHONE": {
+          "full": 17,
+          "n": 17
+        },
+        "type/URL": {
+          "full": 8,
+          "n": 8
+        }
+      }
+    },
+    "h": {
+      "passed": true,
+      "stats": {
+        "format/digits-compact": {
+          "full": 24,
+          "n": 24
+        },
+        "format/digits-separated": {
+          "full": 120,
+          "n": 120
+        },
+        "format/lower": {
+          "full": 50,
+          "n": 50
+        },
+        "format/mixed": {
+          "full": 1,
+          "n": 1
+        },
+        "format/title": {
+          "full": 62,
+          "n": 62
+        },
+        "format/upper": {
+          "full": 8,
+          "n": 8
+        },
+        "total": {
+          "clean_changed": 1,
+          "clean_texts": 10,
+          "correct": 5122,
+          "extra": 169,
+          "extra_alnum": 116,
+          "extra_texts": 48,
+          "full": 265,
+          "full_texts": 70,
+          "gold": 5122,
+          "masked": 5291,
+          "n": 265,
+          "positive_texts": 70,
+          "texts": 80,
+          "unmarked": 5051
+        },
+        "type/ADDRESS": {
+          "full": 51,
+          "n": 51
+        },
+        "type/BANK": {
+          "full": 6,
+          "n": 6
+        },
+        "type/DATE": {
+          "full": 9,
+          "n": 9
+        },
+        "type/DOC": {
+          "full": 8,
+          "n": 8
+        },
+        "type/EMAIL": {
+          "full": 27,
+          "n": 27
+        },
+        "type/HANDLE": {
+          "full": 9,
+          "n": 9
+        },
+        "type/HEALTH": {
+          "full": 11,
+          "n": 11
+        },
+        "type/INDIRECT": {
+          "full": 4,
+          "n": 4
+        },
+        "type/INITIAL": {
+          "full": 8,
+          "n": 8
+        },
+        "type/IP": {
+          "full": 2,
+          "n": 2
+        },
+        "type/NAME": {
+          "full": 62,
+          "n": 62
+        },
+        "type/OTHER": {
+          "full": 8,
+          "n": 8
+        },
+        "type/PHONE": {
+          "full": 58,
+          "n": 58
+        },
+        "type/URL": {
+          "full": 2,
+          "n": 2
+        }
+      }
+    },
+    "holdout": {
+      "passed": true,
+      "stats": {
+        "format/digits-compact": {
+          "full": 6,
+          "n": 6
+        },
+        "format/digits-separated": {
+          "full": 12,
+          "n": 12
+        },
+        "format/lower": {
+          "full": 10,
+          "n": 10
+        },
+        "format/title": {
+          "full": 18,
+          "n": 18
+        },
+        "total": {
+          "clean_changed": 0,
+          "clean_texts": 5,
+          "correct": 731,
+          "extra": 15,
+          "extra_alnum": 14,
+          "extra_texts": 3,
+          "full": 46,
+          "full_texts": 45,
+          "gold": 731,
+          "masked": 746,
+          "n": 46,
+          "positive_texts": 45,
+          "texts": 50,
+          "unmarked": 930
+        },
+        "type/ADDRESS": {
+          "full": 4,
+          "n": 4
+        },
+        "type/BANK": {
+          "full": 5,
+          "n": 5
+        },
+        "type/CASE": {
+          "full": 6,
+          "n": 6
+        },
+        "type/CONTACT": {
+          "full": 4,
+          "n": 4
+        },
+        "type/DOC": {
+          "full": 7,
+          "n": 7
+        },
+        "type/HEALTH": {
+          "full": 4,
+          "n": 4
+        },
+        "type/INDIRECT": {
+          "full": 4,
+          "n": 4
+        },
+        "type/INITIAL": {
+          "full": 4,
+          "n": 4
+        },
+        "type/THIRD": {
+          "full": 4,
+          "n": 4
+        },
+        "type/TYPO": {
+          "full": 4,
+          "n": 4
+        }
+      }
+    },
+    "i": {
+      "passed": true,
+      "stats": {
+        "format/digits-compact": {
+          "full": 21,
+          "n": 21
+        },
+        "format/digits-separated": {
+          "full": 56,
+          "n": 56
+        },
+        "format/lower": {
+          "full": 36,
+          "n": 36
+        },
+        "format/title": {
+          "full": 71,
+          "n": 71
+        },
+        "format/upper": {
+          "full": 4,
+          "n": 4
+        },
+        "total": {
+          "clean_changed": 0,
+          "clean_texts": 10,
+          "correct": 3504,
+          "extra": 152,
+          "extra_alnum": 129,
+          "extra_texts": 21,
+          "full": 188,
+          "full_texts": 70,
+          "gold": 3504,
+          "masked": 3656,
+          "n": 188,
+          "positive_texts": 70,
+          "texts": 80,
+          "unmarked": 4942
+        },
+        "type/ADDRESS": {
+          "full": 11,
+          "n": 11
+        },
+        "type/BANK": {
+          "full": 16,
+          "n": 16
+        },
+        "type/DATE": {
+          "full": 4,
+          "n": 4
+        },
+        "type/DOC": {
+          "full": 13,
+          "n": 13
+        },
+        "type/EMAIL": {
+          "full": 15,
+          "n": 15
+        },
+        "type/HANDLE": {
+          "full": 5,
+          "n": 5
+        },
+        "type/HEALTH": {
+          "full": 12,
+          "n": 12
+        },
+        "type/INDIRECT": {
+          "full": 5,
+          "n": 5
+        },
+        "type/INITIAL": {
+          "full": 3,
+          "n": 3
+        },
+        "type/IP": {
+          "full": 4,
+          "n": 4
+        },
+        "type/NAME": {
+          "full": 71,
+          "n": 71
+        },
+        "type/OTHER": {
+          "full": 1,
+          "n": 1
+        },
+        "type/PHONE": {
+          "full": 26,
+          "n": 26
+        },
+        "type/URL": {
+          "full": 2,
+          "n": 2
+        }
+      }
+    },
+    "j": {
+      "passed": true,
+      "stats": {
+        "format/digits-compact": {
+          "full": 36,
+          "n": 36
+        },
+        "format/digits-separated": {
+          "full": 86,
+          "n": 86
+        },
+        "format/lower": {
+          "full": 57,
+          "n": 57
+        },
+        "format/mixed": {
+          "full": 1,
+          "n": 1
+        },
+        "format/title": {
+          "full": 76,
+          "n": 76
+        },
+        "format/upper": {
+          "full": 6,
+          "n": 6
+        },
+        "total": {
+          "clean_changed": 2,
+          "clean_texts": 10,
+          "correct": 5471,
+          "extra": 141,
+          "extra_alnum": 104,
+          "extra_texts": 29,
+          "full": 262,
+          "full_texts": 70,
+          "gold": 5471,
+          "masked": 5612,
+          "n": 262,
+          "positive_texts": 70,
+          "texts": 80,
+          "unmarked": 5182
+        },
+        "type/ADDRESS": {
+          "full": 28,
+          "n": 28
+        },
+        "type/BANK": {
+          "full": 11,
+          "n": 11
+        },
+        "type/DATE": {
+          "full": 7,
+          "n": 7
+        },
+        "type/DOC": {
+          "full": 13,
+          "n": 13
+        },
+        "type/EMAIL": {
+          "full": 31,
+          "n": 31
+        },
+        "type/HANDLE": {
+          "full": 11,
+          "n": 11
+        },
+        "type/HEALTH": {
+          "full": 16,
+          "n": 16
+        },
+        "type/INDIRECT": {
+          "full": 5,
+          "n": 5
+        },
+        "type/INITIAL": {
+          "full": 6,
+          "n": 6
+        },
+        "type/IP": {
+          "full": 6,
+          "n": 6
+        },
+        "type/NAME": {
+          "full": 75,
+          "n": 75
+        },
+        "type/OTHER": {
+          "full": 4,
+          "n": 4
+        },
+        "type/PHONE": {
+          "full": 43,
+          "n": 43
+        },
+        "type/URL": {
+          "full": 6,
+          "n": 6
+        }
+      }
+    },
+    "k": {
+      "passed": true,
+      "stats": {
+        "format/digits-compact": {
+          "full": 17,
+          "n": 17
+        },
+        "format/digits-separated": {
+          "full": 40,
+          "n": 40
+        },
+        "format/lower": {
+          "full": 26,
+          "n": 26
+        },
+        "format/mixed": {
+          "full": 2,
+          "n": 2
+        },
+        "format/title": {
+          "full": 74,
+          "n": 74
+        },
+        "format/upper": {
+          "full": 1,
+          "n": 1
+        },
+        "total": {
+          "clean_changed": 0,
+          "clean_texts": 10,
+          "correct": 3398,
+          "extra": 59,
+          "extra_alnum": 9,
+          "extra_texts": 33,
+          "full": 160,
+          "full_texts": 70,
+          "gold": 3398,
+          "masked": 3457,
+          "n": 160,
+          "positive_texts": 70,
+          "texts": 80,
+          "unmarked": 3080
+        },
+        "type/ADDRESS": {
+          "full": 9,
+          "n": 9
+        },
+        "type/BANK": {
+          "full": 6,
+          "n": 6
+        },
+        "type/DATE": {
+          "full": 8,
+          "n": 8
+        },
+        "type/DOC": {
+          "full": 11,
+          "n": 11
+        },
+        "type/EMAIL": {
+          "full": 9,
+          "n": 9
+        },
+        "type/HANDLE": {
+          "full": 6,
+          "n": 6
+        },
+        "type/HEALTH": {
+          "full": 8,
+          "n": 8
+        },
+        "type/INDIRECT": {
+          "full": 5,
+          "n": 5
+        },
+        "type/INITIAL": {
+          "full": 8,
+          "n": 8
+        },
+        "type/IP": {
+          "full": 2,
+          "n": 2
+        },
+        "type/NAME": {
+          "full": 66,
+          "n": 66
+        },
+        "type/OTHER": {
+          "full": 2,
+          "n": 2
+        },
+        "type/PHONE": {
+          "full": 15,
+          "n": 15
+        },
+        "type/URL": {
+          "full": 5,
+          "n": 5
+        }
+      }
+    },
+    "l": {
+      "passed": true,
+      "stats": {
+        "format/digits-compact": {
+          "full": 28,
+          "n": 28
+        },
+        "format/digits-separated": {
+          "full": 98,
+          "n": 98
+        },
+        "format/lower": {
+          "full": 69,
+          "n": 69
+        },
+        "format/title": {
+          "full": 93,
+          "n": 93
+        },
+        "format/upper": {
+          "full": 5,
+          "n": 5
+        },
+        "total": {
+          "clean_changed": 0,
+          "clean_texts": 10,
+          "correct": 5209,
+          "extra": 216,
+          "extra_alnum": 85,
+          "extra_texts": 61,
+          "full": 293,
+          "full_texts": 70,
+          "gold": 5209,
+          "masked": 5425,
+          "n": 293,
+          "positive_texts": 70,
+          "texts": 80,
+          "unmarked": 4611
+        },
+        "type/ADDRESS": {
+          "full": 30,
+          "n": 30
+        },
+        "type/BANK": {
+          "full": 19,
+          "n": 19
+        },
+        "type/DATE": {
+          "full": 17,
+          "n": 17
+        },
+        "type/DOC": {
+          "full": 12,
+          "n": 12
+        },
+        "type/EMAIL": {
+          "full": 21,
+          "n": 21
+        },
+        "type/HANDLE": {
+          "full": 19,
+          "n": 19
+        },
+        "type/HEALTH": {
+          "full": 24,
+          "n": 24
+        },
+        "type/INDIRECT": {
+          "full": 9,
+          "n": 9
+        },
+        "type/INITIAL": {
+          "full": 4,
+          "n": 4
+        },
+        "type/IP": {
+          "full": 1,
+          "n": 1
+        },
+        "type/NAME": {
+          "full": 94,
+          "n": 94
+        },
+        "type/OTHER": {
+          "full": 4,
+          "n": 4
+        },
+        "type/PHONE": {
+          "full": 35,
+          "n": 35
+        },
+        "type/URL": {
+          "full": 4,
+          "n": 4
+        }
+      }
+    },
+    "m": {
+      "passed": true,
+      "stats": {
+        "format/digits-compact": {
+          "full": 18,
+          "n": 18
+        },
+        "format/digits-separated": {
+          "full": 55,
+          "n": 55
+        },
+        "format/lower": {
+          "full": 43,
+          "n": 43
+        },
+        "format/mixed": {
+          "full": 1,
+          "n": 1
+        },
+        "format/title": {
+          "full": 86,
+          "n": 86
+        },
+        "format/upper": {
+          "full": 6,
+          "n": 6
+        },
+        "total": {
+          "clean_changed": 2,
+          "clean_texts": 10,
+          "correct": 4566,
+          "extra": 133,
+          "extra_alnum": 79,
+          "extra_texts": 41,
+          "full": 209,
+          "full_texts": 70,
+          "gold": 4566,
+          "masked": 4699,
+          "n": 209,
+          "positive_texts": 70,
+          "texts": 80,
+          "unmarked": 4335
+        },
+        "type/ADDRESS": {
+          "full": 14,
+          "n": 14
+        },
+        "type/BANK": {
+          "full": 10,
+          "n": 10
+        },
+        "type/DATE": {
+          "full": 7,
+          "n": 7
+        },
+        "type/DOC": {
+          "full": 14,
+          "n": 14
+        },
+        "type/EMAIL": {
+          "full": 14,
+          "n": 14
+        },
+        "type/HANDLE": {
+          "full": 6,
+          "n": 6
+        },
+        "type/HEALTH": {
+          "full": 13,
+          "n": 13
+        },
+        "type/INDIRECT": {
+          "full": 8,
+          "n": 8
+        },
+        "type/INITIAL": {
+          "full": 6,
+          "n": 6
+        },
+        "type/IP": {
+          "full": 3,
+          "n": 3
+        },
+        "type/NAME": {
+          "full": 86,
+          "n": 86
+        },
+        "type/OTHER": {
+          "full": 2,
+          "n": 2
+        },
+        "type/PHONE": {
+          "full": 21,
+          "n": 21
+        },
+        "type/URL": {
+          "full": 5,
+          "n": 5
+        }
+      }
+    },
+    "n": {
+      "passed": true,
+      "stats": {
+        "format/digits-compact": {
+          "full": 31,
+          "n": 31
+        },
+        "format/digits-separated": {
+          "full": 96,
+          "n": 96
+        },
+        "format/lower": {
+          "full": 57,
+          "n": 57
+        },
+        "format/mixed": {
+          "full": 2,
+          "n": 2
+        },
+        "format/title": {
+          "full": 89,
+          "n": 89
+        },
+        "format/upper": {
+          "full": 4,
+          "n": 4
+        },
+        "total": {
+          "clean_changed": 1,
+          "clean_texts": 10,
+          "correct": 5795,
+          "extra": 103,
+          "extra_alnum": 28,
+          "extra_texts": 46,
+          "full": 279,
+          "full_texts": 70,
+          "gold": 5795,
+          "masked": 5898,
+          "n": 279,
+          "positive_texts": 70,
+          "texts": 80,
+          "unmarked": 3579
+        },
+        "type/ADDRESS": {
+          "full": 11,
+          "n": 11
+        },
+        "type/BANK": {
+          "full": 21,
+          "n": 21
+        },
+        "type/DATE": {
+          "full": 12,
+          "n": 12
+        },
+        "type/DOC": {
+          "full": 24,
+          "n": 24
+        },
+        "type/EMAIL": {
+          "full": 29,
+          "n": 29
+        },
+        "type/HANDLE": {
+          "full": 7,
+          "n": 7
+        },
+        "type/HEALTH": {
+          "full": 15,
+          "n": 15
+        },
+        "type/INDIRECT": {
+          "full": 14,
+          "n": 14
+        },
+        "type/INITIAL": {
+          "full": 4,
+          "n": 4
+        },
+        "type/IP": {
+          "full": 3,
+          "n": 3
+        },
+        "type/NAME": {
+          "full": 89,
+          "n": 89
+        },
+        "type/OTHER": {
+          "full": 5,
+          "n": 5
+        },
+        "type/PHONE": {
+          "full": 40,
+          "n": 40
+        },
+        "type/URL": {
+          "full": 5,
+          "n": 5
+        }
+      }
+    },
+    "synthetic": {
+      "passed": true,
+      "stats": {
+        "format/digits-compact": {
+          "full": 105,
+          "n": 105
+        },
+        "format/digits-separated": {
+          "full": 182,
+          "n": 182
+        },
+        "format/title": {
+          "full": 283,
+          "n": 283
+        },
+        "total": {
+          "clean_changed": 0,
+          "clean_texts": 111,
+          "correct": 11786,
+          "extra": 0,
+          "extra_alnum": 0,
+          "extra_texts": 0,
+          "full": 570,
+          "full_texts": 489,
+          "gold": 11786,
+          "masked": 11786,
+          "n": 570,
+          "positive_texts": 489,
+          "texts": 600,
+          "unmarked": 14085
+        },
+        "type/ADDRESS": {
+          "full": 182,
+          "n": 182
+        },
+        "type/EMAIL": {
+          "full": 105,
+          "n": 105
+        },
+        "type/NAME": {
+          "full": 283,
+          "n": 283
+        }
+      }
+    },
+    "unseen": {
+      "passed": true,
+      "stats": {
+        "format/digits-compact": {
+          "full": 11,
+          "n": 11
+        },
+        "format/digits-separated": {
+          "full": 14,
+          "n": 14
+        },
+        "format/lower": {
+          "full": 14,
+          "miss": 1,
+          "n": 15
+        },
+        "format/title": {
+          "full": 18,
+          "n": 18
+        },
+        "total": {
+          "clean_changed": 0,
+          "clean_texts": 10,
+          "correct": 948,
+          "extra": 4,
+          "extra_alnum": 4,
+          "extra_texts": 1,
+          "full": 57,
+          "full_texts": 49,
+          "gold": 959,
+          "masked": 952,
+          "miss": 1,
+          "n": 58,
+          "positive_texts": 50,
+          "texts": 60,
+          "unmarked": 1700
+        },
+        "type/ADDRESS": {
+          "full": 7,
+          "n": 7
+        },
+        "type/BANK": {
+          "full": 5,
+          "n": 5
+        },
+        "type/CONTACT": {
+          "full": 8,
+          "n": 8
+        },
+        "type/DOC": {
+          "full": 6,
+          "n": 6
+        },
+        "type/HEALTH": {
+          "full": 5,
+          "miss": 1,
+          "n": 6
+        },
+        "type/INDIRECT": {
+          "full": 5,
+          "n": 5
+        },
+        "type/INITIAL": {
+          "full": 3,
+          "n": 3
+        },
+        "type/IP": {
+          "full": 2,
+          "n": 2
+        },
+        "type/NAME": {
+          "full": 9,
+          "n": 9
+        },
+        "type/THIRD": {
+          "full": 4,
+          "n": 4
+        },
+        "type/TYPO": {
+          "full": 2,
+          "n": 2
+        },
+        "type/URL": {
+          "full": 1,
+          "n": 1
+        }
+      }
+    }
+  }
+}
